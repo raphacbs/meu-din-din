@@ -29,7 +29,7 @@ spec:
         - name: ghcr-secret
       containers:
         - name: api
-          image: ghcr.io/raphacbs/meu-din-din-api:latest # O Actions vai alterar a tag automaticamente
+          image: ghcr.io/raphacbs/meu-din-din-api:729d75fa6b9bc459a8fed6f8d537da7a52ca6f51
           ports:
             - containerPort: 8080
           env:
