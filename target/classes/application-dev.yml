@@ -1,0 +1,6 @@
+springdoc:
+  api-docs:
+    enabled: true
+  swagger-ui:
+    try-it-out-enabled: false
+    disable-swagger-default-url: true

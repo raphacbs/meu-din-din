@@ -1,0 +1,28 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:testdb;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE;DEFAULT_NULL_ORDERING=HIGH
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  flyway:
+    enabled: true
+
+app:
+  security:
+    jwt-secret: "01234567890123456789012345678901"
+    access-token-max-age-seconds: 28800
+    cookie-secure: false
+    cookie-same-site: Lax
+    allowed-origins:
+      - "http://localhost:8081"
+      - "http://localhost:19006"
+  projection:
+    fixed-delay-ms: 86400000
+  transaction-status-refresh:
+    cron: "-"
+  recurrence-materialization:
+    cron: "-"

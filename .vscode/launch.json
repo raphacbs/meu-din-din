@@ -1,0 +1,41 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Debug: Meu Din Din API",
+      "request": "launch",
+      "mainClass": "com.meudindin.api.MeuDinDinApplication",
+      "projectName": "meu-din-din",
+      "preLaunchTask": "maven: clean compile",
+      "env": {
+        "SPRING_PROFILES_ACTIVE": "dev"
+      }
+    },
+    {
+      "type": "java",
+      "name": "Debug: Classe de Teste Atual",
+      "request": "launch",
+      "mainClass": "",
+      "projectName": "meu-din-din",
+      "preLaunchTask": "maven: clean compile",
+      "env": {
+        "SPRING_PROFILES_ACTIVE": "dev"
+      }
+    },
+    {
+      "type": "java",
+      "name": "Debug: Todos os Testes",
+      "request": "launch",
+      "mainClass": "",
+      "projectName": "meu-din-din",
+      "preLaunchTask": "maven: clean compile",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "env": {
+        "SPRING_PROFILES_ACTIVE": "dev"
+      }
+    }
+  ]
+}
